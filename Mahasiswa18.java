@@ -4,6 +4,16 @@ public class Mahasiswa18 {
     String kelas;
     double ipk;
 
+    Mahasiswa18() {
+    }
+
+    Mahasiswa18(String nim, String nama, String kelas, double ipk) {
+        this.nim = nim;
+        this.nama = nama;
+        this.kelas = kelas;
+        this.ipk = ipk;
+    }
+
     void tampilkanInfo() {
         System.out.println("NIM: " + nim);
         System.out.println("Nama: " + nama);

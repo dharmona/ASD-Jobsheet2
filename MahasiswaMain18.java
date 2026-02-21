@@ -10,5 +10,9 @@ public class MahasiswaMain18 {
         mhs1.ubahKelas("SIB 1F");
         mhs1.ubahIpk(3.9);
         mhs1.tampilkanInfo();
-    }    
+
+        Mahasiswa18 mhs2 = new Mahasiswa18("241075192874", "Asfina", "RPL 1", 3.2);
+        mhs2.ubahIpk(3.8);
+        mhs2.tampilkanInfo();
+    }
 }
